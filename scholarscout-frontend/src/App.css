@@ -1,0 +1,110 @@
+/* Global Modern Theme */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6244ea, #2376dd);
+  min-height: 100vh;
+}
+
+/* Dashboard Container */
+.dashboard-container {
+  width: 100%;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #6244ea, #4158d0);
+  color: #fff;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+  font-size: 17px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: #ffdfdf;
+}
+
+/* Register Button Style */
+.register-btn {
+  background: #ff6b6b;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  color: white !important;
+}
+
+.register-btn:hover {
+  background: #ff8585;
+}
+
+/* Cards Section */
+.cards-section {
+  margin: 60px auto;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Feature Card */
+.feature-card {
+  width: 320px;
+  padding: 30px;
+  background: #fff;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Card Icon */
+.card-icon {
+  font-size: 45px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Card Button */
+.card-btn {
+  margin-top: 15px;
+  background: linear-gradient(135deg, #6244ea, #4158d0);
+  color: white;
+  padding: 10px 15px;
+  font-size: 14px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s ease;
+}
+
+.card-btn:hover {
+  opacity: 0.9;
+}

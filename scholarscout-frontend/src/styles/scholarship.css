@@ -1,0 +1,98 @@
+/* Scholarships Page Styling */
+
+.scholarships-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  color: #1a1a1a;
+}
+
+.sch-title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #2b2b52;
+}
+
+.sch-sub {
+  text-align: center;
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.scholarships-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* SCHOLARSHIP CARD */
+.sch-card {
+  background: #ffffff;
+  padding: 20px 22px;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border-left: 6px solid #4f8ef7;
+}
+
+.sch-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.sch-name {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2d2d5b;
+}
+
+.sch-small {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #444;
+}
+
+/* EXPANDED DETAILS */
+.sch-details {
+  margin-top: 15px;
+  padding: 15px;
+  background: #f5f8ff;
+  border-radius: 10px;
+  border-left: 4px solid #4f8ef7;
+  animation: expand 0.3s ease;
+}
+
+@keyframes expand {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sch-details ul {
+  margin: 8px 0 15px 15px;
+}
+
+.sch-details ul li {
+  margin-bottom: 5px;
+  font-size: 15px;
+}
+
+.sch-details a {
+  color: #006aff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sch-details a:hover {
+  text-decoration: underline;
+}

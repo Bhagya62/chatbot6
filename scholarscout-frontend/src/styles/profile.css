@@ -1,0 +1,121 @@
+/* Full Page Background */
+.profile-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #4a90e2, #1e5bb8);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Profile Card */
+.profile-box {
+  width: 450px;
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Title & Subtitle */
+.profile-box h2 {
+  color: #1e5bb8;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* Input Fields */
+.input-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #1e5bb8;
+  box-shadow: 0 0 8px rgba(30, 91, 184, 0.3);
+  outline: none;
+}
+
+/* Button */
+.profile-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #1e5bb8;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.profile-btn:hover {
+  background-color: #17468f;
+  transform: translateY(-2px);
+}
+
+/* Suggestions */
+.suggestions-container {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.suggestions-container h3 {
+  color: #1e5bb8;
+  margin-bottom: 15px;
+}
+
+.suggestions-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.suggestion-card {
+  background-color: #f0f4ff;
+  padding: 15px 12px;
+  border-radius: 10px;
+  border-left: 5px solid #1e5bb8;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media screen and (max-width: 500px) {
+  .profile-box {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}
